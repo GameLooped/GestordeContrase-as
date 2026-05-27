@@ -1,0 +1,18 @@
+{
+  "name": "SafePass AI - Validador de Contraseñas",
+  "short_name": "SafePass",
+  "description": "App móvil con Inteligencia Artificial para la clasificación de seguridad de contraseñas en tiempo real y generación segura de credenciales locales.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#6366F1",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'><rect width='512' height='512' rx='128' fill='url(%23g)'/><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%236366F1'/><stop offset='100%' stop-color='%23A855F7'/></linearGradient></defs><path d='M256 96c-48.4 0-112 24-112 24v136c0 110 112 160 112 160s112-50 112-160V120s-63.6-24-112-24zm0 240c-39.8 0-72-32.2-72-72s32.2-72 72-72 72 32.2 72 72-32.2 72-72 72z' fill='white'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
