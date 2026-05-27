@@ -1,0 +1,6 @@
+{
+  "name": "SafePass",
+  "description": "App móvil con Machine Learning para la clasificación de seguridad de contraseñas en tiempo real y generación segura de credenciales locales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
